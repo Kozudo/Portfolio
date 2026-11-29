@@ -1,0 +1,120 @@
+:root {
+            --couleur-principale: #2535eb;
+            --couleur-fond: #08090b;
+            --couleur-texte: #e2e3e4;
+        }
+
+        header {
+            background-color: #23345c;
+            color: white;
+            text-align: center;
+            padding: 10px 0 10px;
+        }
+        header p {
+            color: #94a3b8;
+            font-size: 20px;
+            margin-bottom: 20 px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: auto;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 30px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: var(--couleur-principale);
+        }
+
+        a{
+            text-decoration: none;
+        }
+
+        main {
+            max-width: auto;
+            margin: auto;
+        }
+
+        section {
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 43px;
+            border-bottom: 3px solid var(--couleur-principale);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .grille-projets {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        article {
+            background: var(--couleur-carte);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: 0.3s, 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        article:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        article img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .contenu-carte {
+            padding: 15px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        article p {
+            color: #475569;
+            flex-grow: 1;
+        }
+
+        .bouton-projet {
+            text-align: center;
+            background-color: var(--couleur-principale);
+            color: white;
+            text-decoration: none;
+            padding: 10px ;
+            border-radius: 6px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .liste-competences {
+            list-style: none;
+            display: flex;
+            gap: 12px;
+        }
+
+        .liste-competences li {
+            background-color: #e2e8f0;
+            color: #0f172a;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+        }   
